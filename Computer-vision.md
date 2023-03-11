@@ -36,7 +36,7 @@ Sample images
 </p>
 
 <p align = "center">
-<img src="imgs/sample_imgs.png" width=50% height=50% title="Sample images">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/sample_imgs.png" width=40% height=40% title="Sample images">
 </p>
 
 ### Data product
@@ -117,7 +117,11 @@ Several experiments were conducted for each of these learning methods, and the f
 
 <p align = "center">
 Summary table
-<img src="imgs/summary_table.jpg" title="Summary table">
+</p>
+
+<p align = "center">
+
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/summary_table.jpg" width=60% height=60% title="Summary table">
 </p>
 
 The first three columns refer to the main model configurations: learning method, whether the images passed during model training had three color channels (True) or were in gray scale (False), whether data augmentation was used to expand the training dataset. The remaining columns are the total elapsed time during model fitting and *performance metrics* evaluated on test data: accuracy, weighted precision, weighted recall, weighted F1 score and Matthews Correlation Coefficient (MCC). All of these data refers to individual models, the best for each learning method.
@@ -131,8 +135,9 @@ Neural networks required several rounds of unique procedures of training, valida
 <p align = "center">
 Experiments assessment
 </p>
+
 <p align = "center">
-<img src="imgs/experiments.jpg" title="Experiments assessment">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/experiments.jpg" width=20% height=20% title="Experiments assessment">
 </p>
 
 *Note*: besides of the fact that each round of experimentation with logistic regression (LR) and LightGBM involves multiple different combinations of hyper-parameters, which explains why only 2 experiments were implemented for each method, it is also important to highligh that the high number of experiments with CNN and Transfer Learning derives from:
@@ -170,7 +175,7 @@ The best overall model, the **Transfer Learning** model, was trained on top of [
 Transfer Learning model architecture
 </p>
 <p align = "center">
-<img src="../artifacts/arch_1672278906.jpg" title="Transfer Learning model architecture">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/artifacts/arch_1672278906.jpg" width=50% height=50% title="Transfer Learning model architecture">
 </p>
 
 #### Expected performance
@@ -187,7 +192,7 @@ The **performance by class** can be depicted using the confusion matrix.
 Confusion matrix
 </p>
 <p align = "center">
-<img src="imgs/conf_matrix.jpg"  width=45% height=45% title="Confusion matrix">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/conf_matrix.jpg"  width=35% height=35% title="Confusion matrix">
 </p>
 
 The confusion matrix shows that **the class the model identifies the best is *cardboard*** (16% of train and test data). All but one misclassified cardboard images were predicted to be of a single class (paper), and also all but one images wrongly predicted to be cardboard actually belong to a single class, paper again. **The model has shown the worst performance when dealing with the *trash class***, the smallest available (5% of train and 7% of test data). This class has a pattern inverse to that seen in cardboards. The model has ambiguous performance when it comes to plastic images: it does well identifying true plastic images, basically being wrong when it takes as glass what is actually plastic; but the model predicts as being plastic several images that actually belong to a variety of other true classes.
@@ -206,8 +211,9 @@ The analysis of performance by class is also reflected by **performance metrics 
 <p align = "center">
 Performance by true class
 </p>
+
 <p align = "center">
-<img src="imgs/performance_class.jpg" width=45% height=45% title="Performance by true class">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/performance_class.jpg" width=35% height=35% title="Performance by true class">
 </p>
 
 #### Understanding classification errors
@@ -216,8 +222,9 @@ Now, let's see some **misclassified images** to understand how reasonable are th
 <p align = "center">
 Cardboard image classified as paper
 </p>
+
 <p align = "center">
-<img src="imgs/error1.jpg" width=40% height=40% title="Cardboard image classified as paper">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error1.jpg" width=40% height=40% title="Cardboard image classified as paper">
 </p>
 
 Next, another misclassified cardboard image in which it is clear why the model was confused, giving large weight to both plastic and trash classes as a consequence of the tape glued to the center of the cardboard.
@@ -226,7 +233,7 @@ Next, another misclassified cardboard image in which it is clear why the model w
 Cardboard image classified as trash
 </p>
 <p align = "center">
-<img src="imgs/error2.jpg" width=40% height=40% title="Cardboard image classified as trash">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error2.jpg" width=40% height=40% title="Cardboard image classified as trash">
 </p>
 
 Another fuzzy prediction is found in this glass image to which the model was not able to give a confident prediction.
@@ -235,7 +242,7 @@ Another fuzzy prediction is found in this glass image to which the model was not
 Glass image classified as plastic
 </p>
 <p align = "center">
-<img src="imgs/error3.jpg" width=40% height=40% title="Glass image classified as plastic">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error3.jpg" width=40% height=40% title="Glass image classified as plastic">
 </p>
 
 The next two metal images have clear features typical to papers and plastic, respectively. The first image of a can of soda or beer is so smashed that the model has taken it to be a crumpled paper. The second image has a curvature similar to a plastic container of some liquid as a juice.
@@ -244,14 +251,14 @@ The next two metal images have clear features typical to papers and plastic, res
 Metal image classified as paper
 </p>
 <p align = "center">
-<img src="imgs/error4.jpg" width=40% height=40% title="Metal image classified as paper">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error4.jpg" width=40% height=40% title="Metal image classified as paper">
 </p>
 
 <p align = "center">
 Metal image classified as plastic
 </p>
 <p align = "center">
-<img src="imgs/error5.jpg" width=40% height=40% title="Metal image classified as plastic">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error5.jpg" width=40% height=40% title="Metal image classified as plastic">
 </p>
 
 Now, this image is specially interesting because even a human being can have a hard time guessing if the object is metal or plastic, even though its true label is actually paper.
@@ -260,7 +267,7 @@ Now, this image is specially interesting because even a human being can have a h
 Paper image classified as plastic
 </p>
 <p align = "center">
-<img src="imgs/error7.jpg" width=40% height=40% title="Paper image classified as plastic">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error7.jpg" width=40% height=40% title="Paper image classified as plastic">
 </p>
 
 The last image illustrates the problem of defining what is trash, since an object of this class is most of the time constructed using paper, plastic, glass or metal, but to be trash a garbage item is expected to have any dirt or organic residuals in it. This makes the job of identifying trash images particularly challenging.
@@ -269,7 +276,7 @@ The last image illustrates the problem of defining what is trash, since an objec
 Trash image classified as plastic
 </p>
 <p align = "center">
-<img src="imgs/error9.jpg" width=40% height=40% title="Trash image classified as plastic">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/error9.jpg" width=40% height=40% title="Trash image classified as plastic">
 </p>
 
 ### Deployment
@@ -282,7 +289,10 @@ This image summarizes how the image classification model developed is combined w
 
 <p align = "center">
 Deployment architecture
-<img src="imgs/deploy_arch.jpg" title="Deployment architecture">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/deploy_arch.jpg" width=50% height=50% title="Deployment architecture">
 </p>
 
 #### Application interface (model + Streamlit front-end)
@@ -332,17 +342,28 @@ The main steps of server configuration is illustrated in the following images:
 
 <p align = "center">
 AWS Management Console
-<img src="imgs/ec2_1.jpg" title="AWS Management Console">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_1.jpg" width=40% height=40% title="AWS Management Console">
 </p>
 
 <p align = "center">
 Network settings
-<img src="imgs/ec2_2.jpg" title="Security group">
 </p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_2.jpg" width=40% height=40% title="Security group">
+</p>
+
 The security group should allow HTTP (or HTTPS) inbound traffic to the EC2 instance, at the same time it blocks access to other ports, such as port 22, which allows SSH access and control of the instance. Additionally, the port 8000 was allowed for inbound traffic ("custom TCP"), since it was the port used to deploy the application:
+
 <p align = "center">
 Port 8000 allowed for inbound traffic
-<img src="imgs/ec2_4.jpg" title="Security group">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_4.jpg" width=60% height=60% title="Security group">
 </p>
 
 After the EC2 instance has been created and launched, its configuration make use of the following commands:
@@ -370,7 +391,10 @@ Just a few commands are need in order to get the Docker image of the web-applica
 
 <p align = "center">
 Docker images
-<img src="imgs/ec2_5.jpg" title="Docker images">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_5.jpg" width=50% height=50% title="Docker images">
 </p>
 
 Then, to run the web-application the following commands should be executed so a Docker container is launched:
@@ -383,21 +407,30 @@ Then, to run the web-application the following commands should be executed so a 
 
 <p align = "center">
 Docker container launched
-<img src="imgs/ec2_6.jpg" title="Docker containers">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_6.jpg" width=50% height=50% title="Docker containers">
 </p>
 
 Finally, to consume the web-application the user should just access its URL, given by the EC2 instance public IP plus the port where the application was hosted:
 
 <p align = "center">
 Access to the web-application
-<img src="imgs/ec2_7.jpg" title="Access to the web-application">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/ec2_7.jpg" width=50% height=50% title="Access to the web-application">
 </p>
 
 After uploading an image, the user interaction with the web-application implies in the following outcomes:
 
 <p align = "center">
 Application outcomes
-<img src="imgs/app_outcomes.jpg" title="Application outcomes">
+</p>
+
+<p align = "center">
+<img src="https://github.com/m-rosso/computer_vision/blob/main/docs/imgs/app_outcomes.jpg" width=40% height=40% title="Application outcomes">
 </p>
 
 ### Future work
